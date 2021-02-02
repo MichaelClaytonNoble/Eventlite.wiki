@@ -29,6 +29,7 @@
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
 | location           | string    | not null              |
+| category           | string    | not null
 | recurring          | boolean   | not null              |
 | start_date         | date      | not null              |
 | start_time         | time      | not null              |
