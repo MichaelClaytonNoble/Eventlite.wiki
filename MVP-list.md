@@ -1,33 +1,39 @@
 # MVP-list
 
-Robinscarf, is a clone of the stock trading application, Robinhood, where users can invest in stock and cryptocurrency as well as investigate current stock prices. 
-
+Eventlite allows users to search for and buy tickets for events or create their own events. 
 ### 1. Hosting on Heroku (02/09/2020)
-
 ### 2. New account creation, login, and guest/demo login (02/10/2020, 1 days)
 * Users can login using demo account to test drive the site
-* Users must login to access certain features like (dashboard, observe stocks)
+* Users must login to access certain features
+* Onboarding
 
-### 3. Dashboard+Portfolio (02/11/2020, 3 days)
-* Users can see their assets and linked bank accounts.
-* Users can view recent news articles.
-* User’s can view a graph of their balance over time. 
+### 3. Events (02/11/2020, 3 days)
+* Event details (location, time, etc)
+* Tags, Follow the event or organizer 
+* View other events from this organizer
+* Suggested Events
 
-### 4. Asset/Stock Detail (02/14/2020, 3 days)
-* Shows relevant information about the stock, company, news, and watch list suggestions
-* User’s can choose to buy and sell shares
-* Graph displays real time stock increase
+### 4. Registration & Tickets(02/14/2020, 3 days)
+* Option to use Promo code 
+* Option to purchase different types of tickets
+* Ticket page (past orders, upcoming orders) 
 
-### 5. Watchlist (02/17/2020, 1 days)
-* Users can add or remove stocks from their watchlist
-* Displays current price of stock and percentage increase/decrease
+### 5. Categories (02/17/2020, 1 days)
+* Users can search for events by category and by name.
+* Users can browse for events using filters
 
-### 6. Asset/Stock Search (02/18/2020, 1 day)
-* Users can search for stocks
-* Autocomplete and most popular searches 
-* Users can search for stocks by both company name and code
+### 6. Bookmark events (02/18/2020, 1 day)
+* Add event to collection
+* Create new collections
+* Likes page
 
 ### 7. Production README (02/19/2020, 1 day)
 
+### Bonus Features
 
+### Feature 1: Google Maps Integration (2 days)
+*  Google Maps 
+
+### Feature 2: Change language(2 days)
+*  User can display the website in different languages
 
