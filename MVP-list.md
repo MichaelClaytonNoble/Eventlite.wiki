@@ -34,6 +34,6 @@ Eventlite allows users to search for and buy tickets for events or create their 
 ### Feature 1: Google Maps Integration (2 days)
 *  Google Maps 
 
-### Feature 2: Change language(2 days)
+### Feature 2: Change language (2 days)
 *  User can display the website in different languages
 
