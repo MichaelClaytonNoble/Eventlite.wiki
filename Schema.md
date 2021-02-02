@@ -60,6 +60,7 @@
 | id          | integer   | not null, primary key |
 | quantity    | integer   | not null              |
 | price       | integer   | not null              |
+| name        | string    | not null              |
 | user_id     | integer   | not null              |
 | event_id    | integer   | not null              |
 |             |           |                       |
