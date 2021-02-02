@@ -1,6 +1,6 @@
-Welcome to the Robinscarf wiki!
+Welcome to the Eventlite wiki!
 
-# Robinscarf Design Documents
+# Eventlite Design Documents
 
 [Robinscarf Live](https://github.com/makonobo/Robinhood_Clone/wiki/)
 
