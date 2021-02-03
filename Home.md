@@ -2,7 +2,7 @@ Welcome to the Eventlite wiki!
 
 # Eventlite Design Documents
 
-[Robinscarf Live](https://github.com/makonobo/Robinhood_Clone/wiki/)
+[Eventlite Live](https://github.com/makonobo/Eventlite/wiki/)
 
 * [MVP list](https://github.com/makonobo/Robinhood_Clone/wiki/MVP-list)
 * [Schema](https://github.com/makonobo/Robinhood_Clone/wiki/Schema)
