@@ -8,7 +8,7 @@ Eventlite allows users to search for and buy tickets for events or create their 
 * Onboarding process, users preferences are saved along with the profile to help generate event suggestions. 
 
 ### 3. Events (02/11/2020, 3 days)
-* Users can create new events, view other events, update their events, and delete their events.
+* Users can create new events, view other events, update their events, and delete their events. (CRUD)
 * Events are associated with tags, Tags are what associates events with similarities.
 
 ### 4. Registration & Tickets(02/14/2020, 3 days)
