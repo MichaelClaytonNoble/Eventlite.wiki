@@ -29,14 +29,14 @@
 |--------------------|-----------|-----------------------|
 | id                 | integer   | not null, primary key |
 | location           | string    | not null              |
-| category           | string    | not null
+| address            | string    | not null              |
+| venue              | string    |                       |
+| category           | string    | not null              |
 | recurring          | boolean   | not null              |
-| start_date         | date      | not null              |
-| start_time         | time      | not null              |
-| end_date           | date      | not null              |
-| end_time           | time      | not null              |
-| display_start_time | boolean   | not null              |
-| display_end_time   | boolean   | not null              |
+| start              | timestamp | not null              |
+| end                | timestamp |                       |
+| display_start      | boolean   | not null              |
+| display_end        | boolean   | not null              |
 |                    |           |                       |
 | created_at         | datetime  | not null              |
 | updated_at         | datetime  | not null              |
