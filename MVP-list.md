@@ -13,7 +13,7 @@ Eventlite allows users to search for and buy tickets for events or create their 
 
 ### 4. Registration & Tickets(02/14/2020, 3 days)
 * Users can create different types tickets along with their events 
-* Tickets associate registered
+* Tickets associate registered users to the events
 * Option to purchase different types of tickets
 * Ticket page (past orders, upcoming orders) 
 
@@ -23,9 +23,9 @@ Eventlite allows users to search for and buy tickets for events or create their 
 
 ### 6. Bookmark events (02/18/2020, 1 day)
 * Add event to collection
-* Create new collections
-* Likes page
-* Event Suggestions 
+* Create custom lists to add events
+* Users can like events and add them to a collection 
+* Users are suggested events based on previously attended events' tags and category. 
 
 ### 7. Production README (02/19/2020, 1 day)
 
