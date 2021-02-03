@@ -3,18 +3,17 @@
 Eventlite allows users to search for and buy tickets for events or create their own events. 
 ### 1. Hosting on Heroku (02/09/2020)
 ### 2. New account creation, login, and guest/demo login (02/10/2020, 1 days)
-* Users can login using demo account to test drive the site
-* Users must login to access certain features
-* Onboarding
+* Users can login using demo account to test drive the site.
+* Users must login to access certain features.
+* Onboarding process, users preferences are saved along with the profile to help generate event suggestions. 
 
 ### 3. Events (02/11/2020, 3 days)
-* Event details (location, time, etc)
-* Tags, Follow the event or organizer 
-* View other events from this organizer
-* Suggested Events
+* Users can create new events, view other events, update their events, and delete their events.
+* Events are associated with tags, Tags are what associates events with similarities.
 
 ### 4. Registration & Tickets(02/14/2020, 3 days)
-* Option to use Promo code 
+* Users can create different types tickets along with their events 
+* Tickets associate registered
 * Option to purchase different types of tickets
 * Ticket page (past orders, upcoming orders) 
 
@@ -26,6 +25,7 @@ Eventlite allows users to search for and buy tickets for events or create their 
 * Add event to collection
 * Create new collections
 * Likes page
+* Event Suggestions 
 
 ### 7. Production README (02/19/2020, 1 day)
 
