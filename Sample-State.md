@@ -1,4 +1,3 @@
-```javascript)
 {
   entities: {
     users: {
@@ -102,5 +101,16 @@
         event_id: 2
       }
     }
+  },
+  session: {
+    currentUser: 1
+  },
+  ui: {
+    modalOpen: true
+  },
+  errors: {
+    userErrors: [],
+    sessionErrors: [],
+    postErrors: []
   }
 }
