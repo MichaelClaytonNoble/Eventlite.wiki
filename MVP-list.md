@@ -18,8 +18,8 @@ Eventlite allows users to search for and buy tickets for events or create their 
 * Ticket page (past orders, upcoming orders) 
 
 ### 5. Categories (02/17/2020, 1 days)
-* Users can search for events by category and by name.
-* Users can browse for events using filters
+* Events are categorized by type
+* Users can select events by categories
 
 ### 6. Bookmark events (02/18/2020, 1 day)
 * Add event to collection
@@ -34,6 +34,8 @@ Eventlite allows users to search for and buy tickets for events or create their 
 ### Feature 1: Google Maps Integration (2 days)
 *  Google Maps 
 
-### Feature 2: Change language (2 days)
-*  User can display the website in different languages
+### Feature 2: Search Bar (2 days)
+* Users can search for events by filtering for characteristics/properties
+* Users can search for events by tags 
+* Users can apply tags to events they have created to link to similar events
 
