@@ -1,71 +1,97 @@
 
-# users
-| Column Name     | Data Type | Options                   |
-|-----------------|-----------|---------------------------|
-| id              | integer   | not null, primary key     |
-| password_digest | string    | not null                  |
-| email           | string    | not null, indexed, unique |
-| session_token   | string    | not null, indexed, unique |
-|                 |           |                           |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+# `users`
+| `column_name`   | `data_type` | `options`                 |
+|-----------------|-------------|---------------------------|
+| id              | integer     | not null, primary key     |
+| password_digest | string      | not null                  |
+| email           | string      | not null, indexed, unique |
+| session_token   | string      | not null, indexed, unique |
+|                 |             |                           |
+| created_at      | datetime    | not null                  |
+| updated_at      | datetime    | not null                  |
+* `users` has many `events`
+* `users` has many `events` as attended_events through `tickets`
+* `users` has many `events` as followed_events through `follows`
+* `users` has many `tickets`
+* `users` has many `follows`
 
-# events
-| Column Name      | Data Type | Options               |
-|------------------|-----------|-----------------------|
-| id               | integer   | not null, primary key |
-| title            | string    | not null              |
-| description      | text      | not null              |
-|                  |           |                       |
-| ticket_id        | integer   | not null              |
-| event_details_id | integer   | not null              |
-|                  |           |                       |
-| created_at       | datetime  | not null              |
-| updated_at       | datetime  | not null              |
+# `events`
+| `column_name` | `data_type` | `options`             |
+|---------------|-------------|-----------------------|
+| id            | integer     | not null, primary key |
+| title         | string      | not null              |
+| description   | text        | not null              |
+|               |             |                       |
+| location      | string      | not null              |
+| address       | string      | not null              |
+| venue         | string      |                       |
+| recurring     | boolean     | not null              |
+| start         | timestamp   | not null              |
+| end           | timestamp   |                       |
+| display_start | boolean     | not null              |
+| display_end   | boolean     | not null              |
+| creator_id    | integer     | not null, foreign key |
+|               |             |                       |
+| created_at    | datetime    | not null              |
+| updated_at    | datetime    | not null              |
+* `events` belongs to `users` as creator_id
+* `events` has one `categories`
+* `events` has many `tickets`
+* `events` has many `users` as attendees through `tickets`
+* `events` has many `users` as followees through `follows`
+
+# `event_categories`
+| `column_name` | `data_type` | `options`             |
+|---------------|-------------|-----------------------|
+| id            | integer     | not null, primary key |
+| event_id      | integer     | not null, foreign key |
+| category_id   | integer     | not null, foreign key |
+|               |             |                       |
+| created_at    | datetime    | not null              |
+| updated_at    | datetime    | not null              |
+* `event_categories` has many `events` using FK: event_id
+* `event_categories` has one `category` using FK: category_id
+
+# `follows`
+| `column_name` | `data_type` | `options`             |
+|---------------|-------------|-----------------------|
+| id            | integer     | not null, primary key |
+| user_id       | integer     | not null, foreign key |
+| event_id      | integer     | not null, foreign key |
+|               |             |                       |
+| created_at    | datetime    | not null              |
+| updated_at    | datetime    | not null              |
+* `follows` has many `users` as followers using FK: user_id
+* `follows` has many `events` using FK: event_id
 
 
-# event_details
-| Column Name        | Data Type | Options               |
-|--------------------|-----------|-----------------------|
-| id                 | integer   | not null, primary key |
-| location           | string    | not null              |
-| address            | string    | not null              |
-| venue              | string    |                       |
-| category           | string    | not null              |
-| recurring          | boolean   | not null              |
-| start              | timestamp | not null              |
-| end                | timestamp |                       |
-| display_start      | boolean   | not null              |
-| display_end        | boolean   | not null              |
-|                    |           |                       |
-| created_at         | datetime  | not null              |
-| updated_at         | datetime  | not null              |
-|                    |           |                       |
+# `tickets`
+| `column_name` | `data_type` | `options`             |
+|---------------|-------------|-----------------------|
+| id            | integer     | not null, primary key |
+| quantity      | integer     | not null              |
+| price         | integer     | not null              |
+| name          | string      | not null              |
+| event_id      | integer     | not null, foreign key |
+|               |             |                       |
+| created_at    | datetime    | not null              |
+| updated_at    | datetime    | not null              |
+* `tickets` belongs to `events` using FK: event_id
+* `tickets` has many `users` as attendees through `users_tickets`
 
-# follows
-| Column Name | Data Type | Options               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null              |
-| event_id    | integer   | not null              |
-|             |           |                       |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
-|             |           |                       |
-
-
-# tickets
-| Column Name | Data Type | Options               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| quantity    | integer   | not null              |
-| price       | integer   | not null              |
-| name        | string    | not null              |
-| user_id     | integer   | not null              |
-| event_id    | integer   | not null              |
-|             |           |                       |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+# `users_tickets`
+| `column_name` | `data_type` | `options`             |
+|---------------|-------------|-----------------------|
+| id            | integer     | not null, primary key |
+| user_id       | integer     | not null, foreign key |
+| event_id      | integer     | not null, foreign key |
+|               |             |                       |
+| created_at    | datetime    | not null              |
+| updated_at    | datetime    | not null              |
+* `users_tickets` belongs to `users` using FK: user_id
+* `users_tickets` belongs to `events` using FK: event_id
+* `users_tickets` has many `users` as ticket_holders
+* `users_tickets` has many `events` as tickets_events
 
 
 
