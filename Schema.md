@@ -94,12 +94,12 @@
 |---------------|-------------|-----------------------|
 | id            | integer     | not null, primary key |
 | user_id       | integer     | not null, foreign key |
-| event_id      | integer     | not null, foreign key |
+| ticket_id     | integer     | not null, foreign key |
 |               |             |                       |
 | created_at    | datetime    | not null              |
 | updated_at    | datetime    | not null              |
 * `users_tickets` belongs to `users` using FK: user_id
-* `users_tickets` belongs to `events` using FK: event_id
+* `users_tickets` belongs to `tickets` using FK: ticket_id
 * `users_tickets` has many `users` as ticket_holders
 * `users_tickets` has many `events` as tickets_events
 
