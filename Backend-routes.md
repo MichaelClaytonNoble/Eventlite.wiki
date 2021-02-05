@@ -7,7 +7,7 @@
 * `POST /api/users` - sign up
 
 ### `follows`
-* `GET /api/follows/:user_id - find all of a users followed events
+* `GET /api/follows/:user_id` - find all of a users followed events
 
 ### `session`
 * `POST /api/session` - sign in
