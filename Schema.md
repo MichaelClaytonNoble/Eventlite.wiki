@@ -40,6 +40,16 @@
 * `events` has many `users` as attendees through `tickets`
 * `events` has many `users` as followees through `follows`
 
+# `categories`
+| `column_name` | `data_type` | `options`             |
+|---------------|-------------|-----------------------|
+| id            | integer     | not null, primary key |
+| name          | string      | not null              |
+|               |             |                       |
+| created_at    | datetime    | not null              |
+| updated_at    | datetime    | not null              |
+* `categories` has many `events` through `event_categories`
+
 # `event_categories`
 | `column_name` | `data_type` | `options`             |
 |---------------|-------------|-----------------------|
