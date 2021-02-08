@@ -1,7 +1,5 @@
 * `/`
   * `Splash`
-* `/signin`
-  * `SessionEmailForm`
 * `/signin/signup`
   * `UsersCreateForm`
 * `/signin/login`
@@ -27,11 +25,11 @@
 * `/u/:userId`
   * `MyTicketsIndex`
     * `MyTicketsItemIndex`
-  * `MyFollowsIndex`
-    * `MyFollowsItemIndex`
+  * `MyLikesIndex`
+    * `MyLikesItemIndex`
 * `/u/:userId/favorites/events`
-  * `MyFollowsIndex`
-    * `MyFollowsItemIndex`
+  * `MyLikesIndex`
+    * `MyLikesItemIndex`
 
 
 * `/d/state--city/events`
