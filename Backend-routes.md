@@ -17,9 +17,6 @@
 * `POST /api/events/` - create an event
 * `GET /api/events/:id` - retrieve an events information
 
-### `users_events`
-* `GET /api/users_events/:user_id` - retrieve a users events they have attended or are attending
-
 ### `tickets`
 * `GET /api/tickets/:id` - returns the remaining amount of tickets that an event can sell 
 * `POST /api/tickets/` - creates a new ticket for an event
