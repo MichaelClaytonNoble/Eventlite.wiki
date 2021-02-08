@@ -7,7 +7,8 @@
 * `POST /api/users` - sign up
 
 ### `follows`
-* `GET /api/follows/:user_id` - find all of a users followed events
+* `POST /api/follows/` - create a follow
+* `DELETE /api/follows/:followId` -delete a follow
 
 ### `session`
 * `POST /api/session` - sign in
@@ -15,7 +16,8 @@
 
 ### `events`
 * `POST /api/events/` - create an event
-* `GET /api/events/:id` - retrieve an events information
+* `GET /api/events/:eventId` - retrieve an events information
+* `DELETE /api/events/:eventId` - delete an event
 
 ### `tickets`
 * `GET /api/tickets/:id` - returns the remaining amount of tickets that an event can sell 
