@@ -23,8 +23,8 @@
 | id            | integer     | not null, primary key |
 | title         | string      | not null              |
 | description   | text        |                       |
-|               |             |                       |
-| location_id   | integer     | not null              |
+| category_id   | integer     | not null, foreign key |
+| location      | string      | not null              |
 | address       | string      |                       |
 | venue         | string      |                       |
 | recurring     | boolean     |                       |
@@ -38,24 +38,11 @@
 | created_at    | datetime    | not null              |
 | updated_at    | datetime    | not null              |
 * `events` belongs to `users` as creator_id
-* `events` belongs to `location` as location_id
-* `events` has one `categories`
-* `events` has one `locations`
+* `events` belongs to `categories`
 * `events` has many `tickets`
 * `events` has many `users` as attendees through `tickets`
 * `events` has many `users` as followees through `follows`
-
-# `locations`
-| `column_name` | `data_type` | `options`             |
-|---------------|-------------|-----------------------|
-| id            | integer     | not null, primary key |
-| location      | string      | not null              |
-| online        | boolean     | not null              |
-| tba           | boolean     | not null              |
-|               |             |                       |
-| created_at    | datetime    | not null              |
-| updated_at    | datetime    | not null              |
-* `locations` has one `events`
+* `events` `locations` inclusion in ["TBA", "ONLINE", "VENUE"]
 
 # `categories`
 | `column_name` | `data_type` | `options`             |
@@ -65,19 +52,7 @@
 |               |             |                       |
 | created_at    | datetime    | not null              |
 | updated_at    | datetime    | not null              |
-* `categories` has many `events` through `event_categories`
-
-# `event_categories`
-| `column_name` | `data_type` | `options`             |
-|---------------|-------------|-----------------------|
-| id            | integer     | not null, primary key |
-| event_id      | integer     | not null, foreign key |
-| category_id   | integer     | not null, foreign key |
-|               |             |                       |
-| created_at    | datetime    | not null              |
-| updated_at    | datetime    | not null              |
-* `event_categories` has many `events` using FK: event_id
-* `event_categories` has one `category` using FK: category_id
+* `categories` has many `events`
 
 # `follows`
 | `column_name` | `data_type` | `options`             |
