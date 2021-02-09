@@ -22,25 +22,40 @@
 |---------------|-------------|-----------------------|
 | id            | integer     | not null, primary key |
 | title         | string      | not null              |
-| description   | text        | not null              |
+| description   | text        |                       |
 |               |             |                       |
-| location      | string      | not null              |
-| address       | string      | not null              |
+| location_id   | integer     | not null              |
+| address       | string      |                       |
 | venue         | string      |                       |
-| recurring     | boolean     | not null              |
+| recurring     | boolean     |                       |
 | start         | timestamp   | not null              |
-| end           | timestamp   |                       |
-| display_start | boolean     | not null              |
-| display_end   | boolean     | not null              |
+| end           | timestamp   | not null              |
+| display_start | boolean     |                       |
+| display_end   | boolean     |                       |
+| time_zone     | timestamptz | not null
 | creator_id    | integer     | not null, foreign key |
 |               |             |                       |
 | created_at    | datetime    | not null              |
 | updated_at    | datetime    | not null              |
 * `events` belongs to `users` as creator_id
+* `events` belongs to `location` as location_id
 * `events` has one `categories`
+* `events` has one `locations`
 * `events` has many `tickets`
 * `events` has many `users` as attendees through `tickets`
 * `events` has many `users` as followees through `follows`
+
+# `locations`
+| `column_name` | `data_type` | `options`             |
+|---------------|-------------|-----------------------|
+| id            | integer     | not null, primary key |
+| location      | string      | not null              |
+| online        | boolean     | not null              |
+| tba           | boolean     | not null              |
+|               |             |                       |
+| created_at    | datetime    | not null              |
+| updated_at    | datetime    | not null              |
+* `locations` has one `events`
 
 # `categories`
 | `column_name` | `data_type` | `options`             |
