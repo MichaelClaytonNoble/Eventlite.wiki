@@ -1,9 +1,11 @@
 * `/`
   * `Splash`
+* `/signin`
+  * `SessionEmailFormContainer`
 * `/signin/signup`
-  * `UsersCreateForm`
+  * `SessionSignupFormContainer`
 * `/signin/login`
-  * `SessionForm`
+  * `SessionLoginFormContainer`
 
 * `/manage/events/create`
   * `EventsBasicInfoForm`
