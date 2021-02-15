@@ -30,9 +30,7 @@
 | recurring     | boolean     |                       |
 | start         | timestamp   | not null              |
 | end           | timestamp   | not null              |
-| display_start | boolean     |                       |
-| display_end   | boolean     |                       |
-| time_zone     | timestamptz | not null
+| time_zone     | string      | not null              |
 | creator_id    | integer     | not null, foreign key |
 |               |             |                       |
 | created_at    | datetime    | not null              |
