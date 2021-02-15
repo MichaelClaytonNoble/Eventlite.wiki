@@ -32,6 +32,7 @@
 | end           | timestamp   | not null              |
 | time_zone     | string      | not null              |
 | creator_id    | integer     | not null, foreign key |
+| about         | text        |                       |
 |               |             |                       |
 | created_at    | datetime    | not null              |
 | updated_at    | datetime    | not null              |
