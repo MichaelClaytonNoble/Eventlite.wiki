@@ -5,7 +5,6 @@ Eventlite allows users to search for and buy tickets for events or create their 
 ### 2. New account creation, login, and guest/demo login (02/10/2020, 1 days)
 * Users can login using demo account to test drive the site.
 * Users must login to access certain features.
-* Onboarding process, users preferences are saved along with the profile to help generate event suggestions. 
 
 ### 3. Events (02/11/2020, 3 days)
 * Users can create new events, view other events, update their events, and delete their events. (CRUD)
@@ -33,6 +32,7 @@ Eventlite allows users to search for and buy tickets for events or create their 
 * Create custom lists to add events
 * Users can like events and add them to a collection 
 * Users are suggested events based on previously attended events' tags and category. 
+* Onboarding process saves users preferences.
 
 ### Feature 2: Search Bar (2 days)
 * Users can search for events by filtering for characteristics/properties
