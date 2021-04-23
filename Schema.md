@@ -25,14 +25,14 @@
 | description   | text        |                       |
 | category_id   | integer     | not null, foreign key |
 | location      | string      | not null              |
-| address       | string      |                       |
 | venue         | string      |                       |
 | recurring     | boolean     |                       |
-| start         | timestamp   | not null              |
-| end           | timestamp   | not null              |
-| time_zone     | string      | not null              |
+| start         | datetime    | not null              |
+| end           | datetime    | not null              |
+| timezone      | string      | not null              |
 | creator_id    | integer     | not null, foreign key |
 | about         | text        |                       |
+| organizer     | string      |                       |
 |               |             |                       |
 | created_at    | datetime    | not null              |
 | updated_at    | datetime    | not null              |
@@ -62,8 +62,8 @@
 |               |             |                       |
 | created_at    | datetime    | not null              |
 | updated_at    | datetime    | not null              |
-* `follows` has many `users` as followers using FK: user_id
-* `follows` has many `events` using FK: event_id
+* `follows` belongs to `users`
+* `follows` belongs to `events`
 
 
 # `tickets`
@@ -74,6 +74,7 @@
 | price         | integer     | not null              |
 | name          | string      | not null              |
 | event_id      | integer     | not null, foreign key |
+| attendee_id
 |               |             |                       |
 | created_at    | datetime    | not null              |
 | updated_at    | datetime    | not null              |
@@ -94,6 +95,17 @@
 * `users_tickets` has many `users` as ticket_holders
 * `users_tickets` has many `events` as tickets_events
 
+
+# `featured_collections`
+| `column_name`   | `data_type` | `options`             |
+|-----------------|-------------|-----------------------|
+| id              | integer     | not null, primary key |
+| title           | string      | not null              |
+| description     | text        | not null              |
+| collection_name | string      | not null              |
+|                 |             |                       |
+| created_at      | datetime    | not null              |
+| updated_at      | datetime    | not null              |
 
 
 
