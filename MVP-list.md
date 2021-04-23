@@ -8,7 +8,7 @@ Eventlite allows users to search for and buy tickets for events or create their 
 
 ### 3. Events (02/11/2020, 3 days)
 * Users can create new events, view other events, update their events, and delete their events. (CRUD)
-* Events can be liked by Users and viewed on a likes page.
+* Events can be liked by Users for reference later. This list is available on the likes page. 
 
 ### 4. Registration & Tickets(02/14/2020, 3 days)
 * Users can create different types tickets along with their events 
@@ -36,6 +36,6 @@ Eventlite allows users to search for and buy tickets for events or create their 
 
 ### Feature 2: Search Bar (2 days)
 * Users can search for events by filtering for characteristics/properties
-* Users can search for events by tags 
+* Users can search for events by tags, title, category, or organizer.
 * Users can apply tags to events they have created to link to similar events
 
