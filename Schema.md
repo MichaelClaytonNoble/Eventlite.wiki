@@ -12,10 +12,12 @@
 | created_at      | datetime    | not null                  |
 | updated_at      | datetime    | not null                  |
 * `users` has many `events`
-* `users` has many `events` as attended_events through `tickets`
-* `users` has many `events` as followed_events through `follows`
-* `users` has many `tickets`
+* `users` has many `tickets` as event_tickets through `events` --tickets created for events created by this user
+* `users` has many `registrations`
+* `users` has many `events` as attended_events through `registrations`
+* `users` has many `tickets` through `registrations` --tickets for events this user plans to attend
 * `users` has many `follows`
+* `users` has many `events` as followed_events through `follows`
 
 # `events`
 | `column_name` | `data_type` | `options`             |
@@ -39,7 +41,8 @@
 * `events` belongs to `users` as creator_id
 * `events` belongs to `categories`
 * `events` has many `tickets`
-* `events` has many `users` as attendees through `tickets`
+* `events` has many `registrations`
+* `events` has many `users` as attendees through `tickets` through `registrations`
 * `events` has many `users` as followers through `follows`
 * `events` `locations` inclusion in ["TBA", "ONLINE", "VENUE"]
 
@@ -71,16 +74,29 @@
 |--------------------|-------------|-----------------------|
 | id                 | integer     | not null, primary key |
 | max_quantity       | integer     | not null              |
-| quantity_purchased | integer     | not null              |    
 | price              | integer     | not null              |
 | name               | string      | not null              |
 | event_id           | integer     | not null, foreign key |
-| user_id            | integer     | not null, foreign key |   
 |                    |             |                       |
 | created_at         | datetime    | not null              |
 | updated_at         | datetime    | not null              |
 * `tickets` belongs to `events` 
-* `tickets` belongs to `users` 
+* `tickets` has many `registrations` 
+* `tickets` has many `users` through `registrations`
+
+# `registration`
+| `column_name`      | `data_type` | `options`             |
+|--------------------|-------------|-----------------------|
+| id                 | integer     | not null, primary key |
+| quantity_purchased | integer     | not null              |    
+| event_id           | integer     | not null, foreign key |
+| ticket_id          | integer     | not null, foreign key |   
+|                    |             |                       |
+| created_at         | datetime    | not null              |
+| updated_at         | datetime    | not null              |
+* `registrations` belongs to `events` 
+* `registrations` belongs to `tickets` 
+* `registrations` has many `events`
 
 
 # `featured_collections`
