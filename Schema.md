@@ -40,7 +40,7 @@
 * `events` belongs to `categories`
 * `events` has many `tickets`
 * `events` has many `users` as attendees through `tickets`
-* `events` has many `users` as followees through `follows`
+* `events` has many `users` as followers through `follows`
 * `events` `locations` inclusion in ["TBA", "ONLINE", "VENUE"]
 
 # `categories`
@@ -67,33 +67,20 @@
 
 
 # `tickets`
-| `column_name` | `data_type` | `options`             |
-|---------------|-------------|-----------------------|
-| id            | integer     | not null, primary key |
-| quantity      | integer     | not null              |
-| price         | integer     | not null              |
-| name          | string      | not null              |
-| event_id      | integer     | not null, foreign key |
-| attendee_id
-|               |             |                       |
-| created_at    | datetime    | not null              |
-| updated_at    | datetime    | not null              |
-* `tickets` belongs to `events` using FK: event_id
-* `tickets` has many `users` as attendees through `users_tickets`
-
-# `users_tickets`
-| `column_name` | `data_type` | `options`             |
-|---------------|-------------|-----------------------|
-| id            | integer     | not null, primary key |
-| user_id       | integer     | not null, foreign key |
-| ticket_id     | integer     | not null, foreign key |
-|               |             |                       |
-| created_at    | datetime    | not null              |
-| updated_at    | datetime    | not null              |
-* `users_tickets` belongs to `users` using FK: user_id
-* `users_tickets` belongs to `tickets` using FK: ticket_id
-* `users_tickets` has many `users` as ticket_holders
-* `users_tickets` has many `events` as tickets_events
+| `column_name`      | `data_type` | `options`             |
+|--------------------|-------------|-----------------------|
+| id                 | integer     | not null, primary key |
+| max_quantity       | integer     | not null              |
+| quantity_purchased | integer     | not null              |    
+| price              | integer     | not null              |
+| name               | string      | not null              |
+| event_id           | integer     | not null, foreign key |
+| user_id            | integer     | not null, foreign key |   
+|                    |             |                       |
+| created_at         | datetime    | not null              |
+| updated_at         | datetime    | not null              |
+* `tickets` belongs to `events` 
+* `tickets` belongs to `users` 
 
 
 # `featured_collections`
