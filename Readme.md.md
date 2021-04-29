@@ -26,7 +26,7 @@ Eventlite is a clone of the self service ticketing and event promotion website. 
 ## Landing Page
 The landing page welcomes users and shows the most relevant events based on recent events and the date. The featured events section presents users with ideas for events that they may want to explore. 
 
-![Landing Page](https://user-images.githubusercontent.com/31423958/116609735-96749080-a8e9-11eb-95f8-81bddf073296.gif)
+![Landing Page](https://gifs.com/gif/landing-page-Y7p0g9)
 
 ## User Authentication
 ** Users can sign up, sign in, and sign out.
