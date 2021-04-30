@@ -28,7 +28,7 @@
 | category_id   | integer     | not null, foreign key |
 | location      | string      | not null              |
 | venue         | string      |                       |
-| recurring     | boolean     |                       |
+| recurring     | boolean     | not null              |
 | start         | datetime    | not null              |
 | end           | datetime    | not null              |
 | timezone      | string      | not null              |
@@ -77,6 +77,7 @@
 | price              | integer     | not null              |
 | name               | string      | not null              |
 | event_id           | integer     | not null, foreign key |
+| paid               | boolean     | not null              |
 |                    |             |                       |
 | created_at         | datetime    | not null              |
 | updated_at         | datetime    | not null              |
@@ -89,14 +90,13 @@
 |--------------------|-------------|-----------------------|
 | id                 | integer     | not null, primary key |
 | quantity_purchased | integer     | not null              |    
-| event_id           | integer     | not null, foreign key |
+| user_id            | integer     | not null, foreign key |
 | ticket_id          | integer     | not null, foreign key |   
 |                    |             |                       |
 | created_at         | datetime    | not null              |
 | updated_at         | datetime    | not null              |
-* `registrations` belongs to `events` 
+* `registrations` belongs to `users` 
 * `registrations` belongs to `tickets` 
-* `registrations` has many `events`
 
 
 # `featured_collections`
