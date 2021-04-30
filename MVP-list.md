@@ -20,22 +20,17 @@ Eventlite allows users to search for and buy tickets for events or create their 
 * Events are categorized by type
 * Users can select events by categories
 
-### 6: Google Maps Integration (2 days)
-*  User's can use a map to view events by their location. 
+### 6: Like / follow events (02/18/2020, 1 day)
+* Logged in users can like and unlike events 
 
 ### 7. Production README (02/19/2020, 1 day)
 
 ### Bonus Features
 
-### Feature 1. Bookmark events (02/18/2020, 1 day)
-* Add event to collection
-* Create custom lists to add events
-* Users can like events and add them to a collection 
-* Users are suggested events based on previously attended events' tags and category. 
-* Onboarding process saves users preferences.
-
-### Feature 2: Search Bar (2 days)
+### Feature 1: Search Bar (2 days)
 * Users can search for events by filtering for characteristics/properties
 * Users can search for events by tags, title, category, or organizer.
 * Users can apply tags to events they have created to link to similar events
 
+### Feature 2: Google Maps Integration (2 days)
+*  User's can use a map to view events by their location. 
