@@ -7,36 +7,31 @@
 * `/signin/login`
   * `SessionLoginFormContainer`
 
-* `/manage/events/create`
-  * `EventsBasicInfoForm`
-* `/manage/events/:eventId/details`
-  * `EventsDetailsForm`
-* `/manage/events/:eventId/tickets/create`
-  * `TicketsCreateForm`
-* `/manage/events/:eventId/tickets`
-  * `EventTicketsIndex`
-    * `EventTicketsItemIndex`
+* `/events/create`
+  * `CreateEventFormContainer`
+* `/events/:eventId/details`
+  * `DetailsEventFormContainer`
+* `/events/:eventId/edit`
+  * `CreateEventFormContainer`
+* `/events/:eventId/tickets/create`
+  * `CreateTicketFormContainer`
 
-* `/myevent/:eventId`
-  * `EventsDashboardComponent`
-* `/organizations/events`
-  * `MyEventsIndex`
-    * `MyEventsItemIndex`
+* `/events/:eventId`
+  * `ShowEventContainer`
 
+* `/:myId/:eventId`
+  * `MyEventsContainer`
+* `/:myId/likes/events`
+  * `ShowLikesContainer`
 
-* `/u/:userId`
-  * `MyTicketsIndex`
-    * `MyTicketsItemIndex`
-  * `MyLikesIndex`
-    * `MyLikesItemIndex`
-* `/u/:userId/favorites/events`
-  * `MyLikesIndex`
-    * `MyLikesItemIndex`
+* `/events/browse/:category`
+  * `BrowseEventsContainer`
+* `/events/browse`
+  * `BrowseEventsContainer`
 
+* `/404`
+  * `PageNotFound`
 
-* `/d/state--city/events`
-  * `EventsIndex`
-    * `EventsItemIndex` 
 
 
 
