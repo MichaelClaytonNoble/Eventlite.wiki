@@ -27,10 +27,13 @@ Eventlite allows users to search for and buy tickets for events or create their 
 
 ### Bonus Features
 
-### Feature 1: Search Bar (2 days)
+### Feature 1: Suggestions (1 days)
+*  User's can user's are provided with Event suggestions based on their viewing history. 
+
+### Feature 2: Search Bar (2 days)
 * Users can search for events by filtering for characteristics/properties
 * Users can search for events by tags, title, category, or organizer.
 * Users can apply tags to events they have created to link to similar events
 
-### Feature 2: Google Maps Integration (2 days)
+### Feature 3: Google Maps Integration (2 days)
 *  User's can use a map to view events by their location. 
