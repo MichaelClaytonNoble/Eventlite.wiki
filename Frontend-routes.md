@@ -29,6 +29,9 @@
 * `/events/browse`
   * `BrowseEventsContainer`
 
+* `/suggestions`
+  * `Suggestions`
+
 * `/404`
   * `PageNotFound`
 
